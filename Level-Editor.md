@@ -14,9 +14,9 @@ Since multiple models are used for stages, which models are visible at a given m
 ### Chunks
 Chunks are the game's way of splitting a level into multiple parts, so only a some of them will show up at a time. Each chunk has a number and is made up of multiple BSP files, if your curiosity made you open one of the game's original ONEs you should have noticed that. This is how a BSP is named:
 
-SLL_MM_NN.BSP or STGLL_MM_NN.BSP
+`SLL_MM_NN.BSP` or `STGLL_MM_NN.BSP`
 
-* The file name starts with S (in some Heroes stages) or STG (other Heroes stages and all Shadow stages)
+* The file name starts with S (in some Heroes stages) or STG (other Heroes stages and all Shadow stages).
 * LL is the level number. In Shadow, this is a 4-digit number (LLLL).
 * MM is the material setting identifier.
 * NN is the chunk number.
@@ -85,13 +85,14 @@ The area to the left of the Level Editor allows exporting and importing of level
 * The model must use triangular faces and must contain vertex position and texture coordinate data; vertex normals will be ignored and vertex colors are optional. Your model must contain only one channel of each data type (vertex position, texture coordinate, vertex colors and normals), otherwise the import will fail.
 * You can double click on a BSP to rename it. This allows you to choose the material flag and chunk number. HPP does not verify if your file name is accurrate, so name it properly.
 * Heroes Power Plant's rendering is **not accurate to the game's**. Always test your models ingame.
+* Raw BSP files extracted from Sonic Heroes will work in Shadow, but the opposite is not true.
 
 ## Model Import Guidelines
 The recommended 3d tool for creating Heroes/Shadow stages is 3ds Max, but nothing stops you from using another one. In this text, the terminology "mesh" is used for an individual model/piece of data in the 3d editor. Other 3d tools might call them differently.
 
 You must split your models into meshes so that each mesh will be converted into one BSP file. You can first split the model into multiple by chunk, then split each chunk into the different components of it: floors should be in their own mesh (ONS) as they recieve shadows and walls (ON) don't. Parts of the model with textures with alpha testing should have the PN in their name, textures with normal alpha should have the AFN in their name, the skybox will be DN, effects such as water and glow will be K and so on.
 
-Name your meshes the same name that their BSP file should receive. You can name your meshes the same name of their BSP so you won't have trouble renaming them later. A file name for the floor models of the third chunk in Seaside Hill would be S01_ONS_03.BSP, a name for a model with alpha textures for the fourth chunk in Casino Park would be STG05_AFN_04.BSP. Note that you can use the shaders from the original stages as well (such as animated water and blue roads from the city levels). Just take a look at the texture name in the original TXD and name your texture accordingly.
+Name your meshes the same name that their BSP file should receive. You can name your meshes the same name of their BSP so you won't have trouble renaming them later. A file name for the floor models of the third chunk in Seaside Hill would be `S01_ONS_03.BSP`, a name for a model with alpha textures for the fourth chunk in Casino Park would be `STG05_AFN_04.BSP`. Note that you can use the shaders from the original stages as well (such as animated water and blue roads from the city levels). Just take a look at the texture name in the original TXD and name your texture accordingly.
 
 There's a maximum of 65535 vertices and triangles per BSP. The game has an internal limit which is actually much lower than that, but that can be disabled by using the TONERR mod (explained [here](Mod-Loader-Setup)). If you wish to stay within these limits for console versions or if you're not using TONERR for some reason, split your files into more chunks. Note that there is a limit of 256 chunks per stage.
 
@@ -112,17 +113,17 @@ The area to the right of the Level Editor is the Visibility Editor.
 
 Ingame, the models for each chunk are visible when the camera is inside the visibility boundaries defined in the visibility file. 
 
-* In Heroes, visibility is in a sLL_blk.bin or stgLL_blk.bin file located in the dvdroot folder. LL is the stage number (explained above)
-* In Shadow, visibility is a stgLLLL.bdt file located in the stage's *_dat.one. LLLL is the stage number (explained above)
+* In Heroes, visibility is in a `sLL_blk.bin` or `stgLL_blk.bin` file located in the dvdroot folder. LL is the stage number (explained above)
+* In Shadow, visibility is a `stgLLLL.bdt` file located in the stage's *_dat.one. LLLL is the stage number (explained above)
 
 In both cases, HPP will manage opening and saving the visiblity file for you, so you do not have to worry about that.
 
 * You can edit each chunk entry's chunk number (you can have multiple entries enabling the same chunk) and bounding box values. Chunk boxes can overlap and multiple chunks can be displayed at once.
 * Make sure all maximum values are higher than the corresponding minimum, otherwise the chunk simply won't work (can you tell me a number which is higher than 20 and lower than 10? I think not!).
 * The _AutoChunk_ function will automatically set chunk boundaries based on the extremities of the BSPs with the same number. The value you can set here on _AutoChunk Add_ is an offset for the boundaries (will be added to positive values and subtracted from negative ones).
-* The _AutoBuild_ function will automatically generate an entire visibility file based on the extremities of the BSPs for each chunk number. All existing visibility data will be deleted and replaced by this! This is the quickest way to generate visibility data for a custom stage.
+* The _AutoBuild_ function will automatically generate an entire visibility file based on the extremities of the BSPs for each chunk number. All existing visibility data will be deleted and replaced by this! **This is the quickest way to generate visibility data for a custom stage as it just requires pressing one button.**
 * You can verify that the chunks are rendered in the proper locations by disabling Render By Chunk and checking them out in HPP.
 
-When you're happy with your visibility layout, save the file as s(tg)LL_blk.bin in your mod stage's Files folder along with the ONE (for Heroes). For Shadow, you don't need to bother with this as the visibility file is saved automatically along with the level models. From now on, when opening the ONE in the Level Editor, the visibility file will be loaded as well.
+When you're happy with your visibility layout, save the file as `s(tg)LL_blk.bin` in your mod stage's `Files` folder along with the ONE (for Heroes). For Shadow, the visibility file is saved automatically when you save the level models. From now on, when opening the ONE in the Level Editor, the visibility file will be loaded as well.
 
 If you have just finished importing custom models and visibility data for your stage, it's a good idea to test ingame and see if they are working. Correctly imported stages load normally even if they have no [textures](Textures) yet.
