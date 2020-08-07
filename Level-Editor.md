@@ -103,6 +103,10 @@ Note: for Heroes, check the original game's dvdroot folder. If there's a s(tg)LL
 
 Since you have no visibility file set up yet, nothing will initially show up; disable the Render By Chunk checkbox under Options (or press the H shortcut key) to disable per-chunk rendering. If you did everything correctly, your models should show up in HPP. See [Textures](Textures) to understand how to enable custom texture display.
 
+![Windy Valley in 3ds Max](https://github.com/igorseabra4/HeroesPowerPlant/wiki/images/3dsmax_windy.png)
+
+This image shows igorseabra4's Windy Valley stage mod in 3ds Max. Note the division into meshes which correspond to different chunks. The skyboxes have been hidden for simplicity.
+
 ## Visibility Editor
 The area to the right of the Level Editor is the Visibility Editor.
 
