@@ -127,3 +127,18 @@ In both cases, HPP will manage opening and saving the visiblity file for you, so
 When you're happy with your visibility layout, save the file as `s(tg)LL_blk.bin` in your mod stage's `Files` folder along with the ONE (for Heroes). For Shadow, the visibility file is saved automatically when you save the level models. From now on, when opening the ONE in the Level Editor, the visibility file will be loaded as well.
 
 If you have just finished importing custom models and visibility data for your stage, it's a good idea to test ingame and see if they are working. Correctly imported stages load normally even if they have no [textures](Textures) yet.
+
+## Disabling Restrictions in Shadow
+If you're editing a Shadow level, the game has certain file names hardcoded which will make it not possible for you to use certain chunk numbers or file names depending on the level. This can be bypassed with the following AR code:
+
+```
+$Unrestrict Geo/Coli Names v2 [dreamsyntax]
+C21E280C 00000006
+81E100F4 3E008004
+62106720 7C0F8000
+40820014 3DE0801E
+61EF2814 7DE803A6
+4E800020 2C030000
+60000000 00000000
+```
+You probably want to leave this code on while creating a level for Shadow, even if you're not having issues initially.
