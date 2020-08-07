@@ -17,7 +17,7 @@ STGLLLL_COLI_NN.BSP
 The files must be named properly for the game to recognize them. Check the [Level List](Level-List) page to see your level's number.
 
 ### Making a Collision Model
-Please see the [Heroes Collision Editor](Collision-Editor-(Heroes)) to see guidelines on creating collision models. Just remember that you must also name your meshes according to their chunk names, similarly to level models.
+Please see the [Heroes Collision Editor](Collision-Editor-(Heroes)) to see guidelines on creating collision models. Just remember that you must also name your meshes according to their chunk names, similarly to level models. Imported OBJ files are converted to BSP.
 
 #### Collision Flags
 Collision flags in Shadow are different from Heroes. These are the letters that HPP supports for flags. **They must be appended to the material names (not mesh names, not texture names!)** in your 3D model editor:
