@@ -6,7 +6,7 @@ Download and install [Magic.TXD](https://www.gtamodding.com/wiki/Magic.TXD), as 
 Textures are contained in TXD archives, each TXD has all textures for a level. Editing textures in the tool is quite straightforward.
 
 ### Heroes
-The TXD files for level textures are located in `dvdroot/textures`. When creating a new stage mod, you'll want to copy the TXD file for the level you are replacing and only add your new textures to the file without replacing the existing ones. Copy the original TXD from your game to your mod's `Files\textures` folder and open it in Magic.TXD.
+The TXD files for level textures are located in `dvdroot\textures`. When creating a new stage mod, you'll want to copy the TXD file for the level you are replacing and only add your new textures to the file without replacing the existing ones. Copy the original TXD from your game to your mod's `Files\dvdroot\textures` folder and open it in Magic.TXD.
 
 Use `Edit->Add` or the `Insert` shortcut key or just drag your new textures into the list to add them to the file. I recommend setting each texture to have mipmaps and DXT1 compression, but you can choose any format you see fit, except for textures with alpha (you can manipulate those settings in Magic.TXD by pressing M with the texture selected; just take a look the format the original textures use and try to mimic it).
 
