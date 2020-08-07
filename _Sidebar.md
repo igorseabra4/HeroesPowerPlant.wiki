@@ -8,6 +8,8 @@
 ### Guides (Heroes/Shadow)
  [Level Editor](Level-Editor)
 
+ [Textures](Textures)
+
  [Layout Editor](Layout-Editor)
 
  [Light Editor](Light-Editor)
