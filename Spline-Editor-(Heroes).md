@@ -8,7 +8,9 @@ Open the Spline Editor from the Mod Loader Config Editor. This editor is used to
 * For each spline, you can choose one of 4 types: null (which effectively disables the spline), autoloops, rails and ball paths (tubes used in Casino Park and BINGO Highway).
 * HPP will try to guess the spline path based on the OBJ file name! If "loop", "rail" or "ball" are present in the OBJ file name, the corresponding type will be set.
 * The splines can be seen in the view if the option is checked. Make sure to click on _Save Splines_ after importing or editing them.
+* Use the _Delete_ button to remove the selected spline.
 * Splines are saved to the Splines.json file located in the same directory as your [Mod Loader Config Editor](Mod-Loader-Config-Editor) Stage.json file (a new one will be created if it doesn't exist).
+* _View Here_ will place HPP's view at the selected point or spline.
 
 Each spline point has two rotation values: pitch (which controls the inclination of the point) and roll (which controls which side is "up" in the spline). Use _AutoPitch_ to automatically set the pitch values for:
 
