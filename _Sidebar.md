@@ -1,6 +1,7 @@
 ## Heroes Power Plant
 * [Home](https://github.com/igorseabra4/HeroesPowerPlant/wiki)
 * [Basic Usage](Basic-HPP-Usage)
+* [Custom Level Tutorial](Custom-Level-Tutorial)
 * [Level List](Level-List)
 
 ### Guides (Heroes/Shadow)
