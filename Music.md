@@ -1,0 +1,1 @@
+Music in both Sonic Heroes and Shadow the Hedgehog is contained in looping ADX files. In a custom Heroes stage mod, adding ADX with the proper names to the bgm folder under dvdroot is enough to the custom music to work ingame.
