@@ -1,4 +1,4 @@
-This page will guide you on using Heroes Power Plant's Texture Patter Editor for working with animated textures for Sonic Heroes.
+This page will guide you on using Heroes Power Plant's Texture Pattern Editor for working with animated textures for Sonic Heroes.
 
 ![Pattern Editor](https://github.com/igorseabra4/HeroesPowerPlant/wiki/images/HPP_pateditor.png)
 
