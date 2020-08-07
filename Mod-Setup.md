@@ -23,3 +23,8 @@ Note the folder path on top of the image. Inside the Files folder, there must be
 Use the [Mod Loader Config Editor](Mod-Loader-Config-Editor) to create the Stage.json file and save it in the proper place. Splines.json will be created and updated automatically by the Spline Editor.
 
 The individual files for each aspect of the stage (ONE files, BIN files, TXD files, CL files...) are all managed by their respective editors. Some of them must be copied from the original game and then edited, while others must be created in HPP.
+
+## Custom Mod
+This is the most advanced step of creating a custom Heroes stage. You should only try this after you're experienced with everything else.
+
+Reloaded II's Stage Injector can't do more than replacing files, start positions and splines. If you want to edit stuff such as bobsleds, Team Chaotix's mission goals, the amount of items you must collect in their missions, the amount of minutes you have for Team Sonic's Extra mission, the ranking requirements (A, B, C, D ranks) for each team, you must create your own mod DLL, and for that you must know at least the basics of programming in C# with Microsoft Visual Studio. Not only that, you can also add your own code to the game, such as the custom coded mid-level music change implemented in the Emerald Coast stage mod. More details on this will be added later, for know if you want to know more about this, you can ask on Heroes Hacking Central on Discord.
