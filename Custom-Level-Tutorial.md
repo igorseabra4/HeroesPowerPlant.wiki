@@ -23,3 +23,6 @@ Follow these pages to understand each aspect of Heroes stages:
 7. [Camera Editor](Camera-Editor-(Heroes)): editing camera files.
 
 See the sidebar for other pages.
+
+## Other
+* [Here](https://www.youtube.com/watch?v=smQFMBxuEWQ) and [here](https://www.youtube.com/watch?v=ylv_ALyT-8s) you can find two quite outdated Heroes stage modding video tutorials.
