@@ -18,3 +18,5 @@ If you've edited the TXD file with Heroes Power Plant open, you must open the te
 TXD files in Shadow are contained inside ONE archives. **You need to use [HeroesONE-Reloaded](https://github.com/Sewer56/HeroesONE-Reloaded/releases)** to open the ONE archives. **Do everything texture-related in Shadow with Heroes Power Plant closed.**
 
 Stage textures are contained in stgLLLL_texCM.one. Open this file with HeroesONE-Reloaded, then extract the STGLLLL_TEXCM.TXD file inside of it. Open this file in Magic.TXD and edit it (the same process for Heroes applies). Once you've done editing, save, close Magic.TXD, reimport the TXD file back using HeroesONE-Reloaded and save. After this, the textures should work both ingame and in HPP.
+
+Textures for [layout objects](Layout-Editor) are contained in stgLLLL_gdt.one. You'll find a large list of files inside this when opening with HeroesONE-Reloaded. Find STG_GTD.TXD, that's the one you're looking for. Extracting, editing, reimporting and saving is the same process for the stage textures.
