@@ -14,5 +14,6 @@ Open the Shadow Spline Editor from the Level Editor -> Shadow Level menu item.
 When importing:
 * The vertices in the file, in order, will be read as a spline.
 * You can import multiple files at once.
+* Point rotation is not set or imported from the OBJ, you must set it yourself.
 * You can edit the spline's settings and data in the box below. Not much is known about Shadow splines yet.
 * Splines are opened and saved from the Level Editor level, that's why you cannot open them separately in this tool (**remember to save in the Level Editor after editing the splines**).
