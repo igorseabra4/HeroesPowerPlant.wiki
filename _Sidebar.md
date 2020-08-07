@@ -14,6 +14,8 @@
 
  [Light Editor](Light-Editor)
 
+ [Music](Music)
+
 ### Guides (Heroes)
  [Mod Setup](Mod-Setup)
 
