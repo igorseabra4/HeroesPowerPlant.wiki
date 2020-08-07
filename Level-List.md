@@ -181,4 +181,5 @@ These are the 4-digit level codes for Shadow the Hedgehog.
 * 0800 - 2-Player Stage 1
 * 0801 - 2-Player Stage 2
 * 0802 - 2-Player Stage 3
-* 0901 to 9901 - Cutscene-only locations
+* 0901 to 0911 - Cutscene-only locations
+* 1000 onwards - Additional Testing/Debug Stages
