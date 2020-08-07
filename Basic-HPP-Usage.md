@@ -36,7 +36,8 @@ Note: saving the project file will not save the individual editors' files! You m
 ## Resources:
 In the resources tab, you can open or clear the currently loaded textures and object ONEs.
 * Textures: you can load those from either a TXD file, a ONE archive which contains TXD files, or a folder containing PNGs. You can load any number of files; if textures with the same names are found, they will be overwritten.
-* Object ONEs: pick ONE files containing (mostly) DFF models, such as a s**_obj.one. This will allow the Layout Editor to display some objects with their actual models instead of representing them by small cubes. TXD files inside the ONEs will be imported automatically.
+* Object ONEs: pick ONE files containing (mostly) DFF models, such as a `s**_obj.one`. This will allow the Layout Editor to display some objects with their actual models instead of representing them by small cubes. TXD files inside the ONEs will be imported automatically. 
+  * It is recommended to at least import `comobj.one` for common stage objects and `s**_obj.one` for individual stage objects.
 
 ## Options (and their shortcut keys):
 * No culling (C): toggles backface culling.
