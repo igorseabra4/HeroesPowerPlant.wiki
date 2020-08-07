@@ -2,6 +2,9 @@ Welcome to the Heroes Power Plant wiki! This wiki contains general information r
 
 This place is still under construction. You might find mistakes, inconsistencies and broken links. Please join [Heroes Hacking Central on Discord](https://discordapp.com/invite/Ku9KRy6) to discuss anything related to HPP, this wiki, or Heroes and Shadow modding in general.
 
+## Extracting Data
+You might simply be looking for a way to extract the stage models from Heroes or Shadow to use somewhere else. In that case, see the [Level Editor](Level-Editor) page to understand where to find these files and how to extract them to a useable format such as DAE or OBJ.
+
 ## Custom Level Tutorial
 This wiki currently has the most up-to-date information on Heroes and Shadow stage modding.
 
