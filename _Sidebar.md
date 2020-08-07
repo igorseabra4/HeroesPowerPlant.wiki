@@ -3,6 +3,8 @@
 
  [Basic Usage](Basic-HPP-Usage)
 
+ [Level List](Level-List)
+
 ### Guides (Heroes/Shadow)
  [Level Editor](Level-Editor)
 
