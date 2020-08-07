@@ -26,6 +26,6 @@
  [Texture Pattern Editor](Texture-Pattern-Editor-(Heroes))
 
 ### Guides (Shadow)
- [Collision Editor (Shadow)](Collision-Editor-(Shadow))
+ [Collision Editor](Collision-Editor-(Shadow))
 
- [Spline Editor (Shadow)](Spline-Editor-(Shadow))
+ [Spline Editor](Spline-Editor-(Shadow))
