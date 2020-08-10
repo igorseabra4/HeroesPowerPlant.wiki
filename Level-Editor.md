@@ -128,18 +128,6 @@ When you're happy with your visibility layout, save the file as `s(tg)LL_blk.bin
 
 If you have just finished importing custom models and visibility data for your stage, it's a good idea to test ingame and see if they are working. Correctly imported stages load normally even if they have no [textures](Textures) yet.
 
-## Extended Material overrides
-Applying certain materials to models are complicated requiring [asm injection](https://info.sonicretro.org/SCHG:Sonic_Heroes/Model_Format#Materials) to set rendering props including blend factors, culling, z-depth and alpha testing.
-
-If you're using them for Heroes, the first 4 bytes on the material section is the following, but requires the asm instructed on the link above for Heroes:
-| Offset | Description                              |
-|--------|------------------------------------------|
-| 0x0    | Source/Dest Factors                      |
-| 0x1    | Flags                                    |
-| 0x2    | Alpha reference                          |
-| 0x3    | Queue                                    |
-
-
 ## Disabling Restrictions in Shadow
 If you're editing a Shadow level, the game has certain file names hardcoded which will make it not possible for you to use certain chunk numbers or file names depending on the level. This can be bypassed with the following AR code:
 
