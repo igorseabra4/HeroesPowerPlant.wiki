@@ -2,7 +2,7 @@ This page will explain how to use the [Reloaded II Mod Loader](https://github.co
 
 ## Steps
 1. First of all, you should be able to open Reloaded II and play other Sonic Heroes mods with it. If you don't know how to do that, see [this page](https://gamebanana.com/tools/6693).
-2. Follow [this guide](https://github.com/Reloaded-Project/Reloaded-II/blob/master/Docs/GettingStartedMods.md) to understand how to create a new blank Heroes mod in Reloaded II.
+2. Follow [this guide](https://github.com/Reloaded-Project/Reloaded-II/blob/master/docs/GettingStartedMods.md) to understand how to create a new blank Heroes mod in Reloaded II.
 3. Alternatively, you can also copy the folder for another stage mod (I recommend [Shadowth's Radical Highway](https://gamebanana.com/maps/200670) as it contains the proper file structure and no additional code files), 
 
 If you have trouble understanding how to set up your folders and files, please examine the files of another stage mod yourself to see how it's done.
