@@ -58,6 +58,27 @@ For Heroes, they are the following:
 
 The Shadow list is quite similar to the Heroes one, but some identifiers are different. For example, in Shadow the letter N is removed from most identifiers that have them, and a new one is present (G for glowing/bloom models).
 
+For Shadow they are the following:
+| Identifier | Description                                  |
+|------------|----------------------------------------------|
+| N          | Unknown                                      |
+| D          | Sky model material                           |
+| OS         | Opaque Solid (ground)                        |
+| OSL        | BAD DO NOT USE                               |
+| O          | Opaque                                       |
+| OW         | Unknown                                      |
+| OL         | BAD DO NOT USE                               |
+| P          | Unknown                                      |
+| AF         | Alpha - has some problems with stacking      |
+| A          | Alpha                                        |
+| AL         | BAD DO NOT USE                               |
+| K          | Alpha / Transparency with depth/stacking     |
+| M          | BAD DO NOT USE                               |
+| G          | Glow                                         |
+| GL         | BAD DO NOT USE                               |
+
+Note the descriptions are not as in-depth/accurate as Heroes. If you find more clear definitions feel free to update this and let us know in HHC.
+
 # Level Editor
 
 ![Level Editor](https://github.com/igorseabra4/HeroesPowerPlant/wiki/images/HPP_leveleditor.png)
@@ -129,7 +150,7 @@ When you're happy with your visibility layout, save the file as `s(tg)LL_blk.bin
 If you have just finished importing custom models and visibility data for your stage, it's a good idea to test ingame and see if they are working. Correctly imported stages load normally even if they have no [textures](Textures) yet.
 
 ## Disabling Restrictions in Shadow
-If you're editing a Shadow level, the game has certain file names hardcoded which will make it not possible for you to use certain chunk numbers or file names depending on the level. This can be bypassed with the following AR code:
+If you're editing a Shadow level, the game has certain file names hardcoded which will make it not possible for you to use certain chunk numbers or file names depending on the level. This can be bypassed with the following gecko code:
 
 ```
 $Unrestrict Geo/Coli Names v2 [dreamsyntax]
@@ -142,3 +163,5 @@ C21E280C 00000006
 60000000 00000000
 ```
 You probably want to leave this code on while creating a level for Shadow, even if you're not having issues initially.
+
+Additionally it is recommended (unless going for console compatibility) to use the 64 MB MEM1 bi2.bin file for Shadow the Hedgehog, to reduce the chance of running out of memory in-game. Place the unlocked bi2.bin file in the \sys folder of your extracted game. This file can be taken from the [ShdTH-Reloaded project](https://github.com/ShadowTheHedgehogHacking/ShdTH-Reloaded/blob/master/ISO%20EDITS/sys/bi2.bin). Don't forget to set Dolphin -> Config -> Advanced -> MEM1 to 64MB if you are using this.
