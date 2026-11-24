@@ -7,3 +7,5 @@ You might simply be looking for a way to extract the stage models from Heroes or
 
 ## Custom Level Tutorial
 See [Custom Level Tutorial](Custom-Level-Tutorial) for a guide on creating customs stages for Heroes or Shadow.
+
+## The successor program for Shadow (Recomp) will live at [github.com/ShadowTheHedgehogHacking](https://github.com/ShadowTheHedgehogHacking)
