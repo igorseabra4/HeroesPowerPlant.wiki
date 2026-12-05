@@ -7,10 +7,10 @@ This page will explain the basics of using Heroes Power Plant.
 
 ### Keyboard view controls
 * **W, A, S, D**: move view forward, left, backward, right
-* **Shift + (W, S)**: move view up, down
+* **Shift + (W, S) / Q or E**: move view up, down
 * **Up, Left, Down, Right**: rotate view up, left, down, right
 * **Ctrl + (W, A, S, D)**: rotate view up, left, down, right (alternative)
-* **Q, E**: decrease interval, increase interval
+* **1, 2**: decrease interval, increase interval
 * **R**: reset view
 * **Z**: toggle mouse mode*
 * **F6**: teleport player to view (if game is running)
